@@ -1,0 +1,5 @@
+method,confidence,VaR_USD,ES_USD
+Synthetic empirical,0.95,8379.3,11026.16
+Synthetic empirical,0.99,13144.64,14737.38
+Gaussian Monte Carlo,0.95,8942.13,11175.22
+Gaussian Monte Carlo,0.99,12636.61,14359.83

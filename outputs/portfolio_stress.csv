@@ -1,0 +1,5 @@
+scenario,equity_return,yield_bp,spread_bp,equity_PnL,rate_PnL,credit_PnL,total_PnL
+Equity selloff,-0.2,0,50,-80000.0,-0.0,-10000.0,-90000.0
+Inflation shock,-0.1,150,30,-40000.0,-40500.0,-6000.0,-86500.0
+Flight to quality,-0.15,-100,100,-60000.0,27000.0,-20000.0,-53000.0
+Joint adverse,-0.25,200,150,-100000.0,-54000.0,-30000.0,-184000.0
