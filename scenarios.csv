@@ -1,0 +1,4 @@
+scenario,annual_contribution_growth,annual_program_growth,annual_other_growth,annual_expense_growth
+Upside,0.2,0.1,0.0,-0.08
+Baseline,0.05,0.05,0.0,0.03
+Adverse,-0.15,-0.1,-0.05,0.06
