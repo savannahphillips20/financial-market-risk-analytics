@@ -1,4 +1,3 @@
-[README-2.md](https://github.com/user-attachments/files/36054871/README-2.md)
 # Financial Risk & Market Risk Portfolio | SECC Case Study + Multi-Asset Risk Lab
 
 **Independent educational portfolio project — Savannah Phillips (Howard University, Economics)**  
